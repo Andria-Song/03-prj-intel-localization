@@ -1,4 +1,6 @@
-@import url("https://fonts.google.com/specimen/Istok+Web?preview.text=Sustainability&specimen.preview.text=Sustainability&categoryFilters=Feeling:%2FExpressive%2FBusiness;Sans+Serif:%2FSans%2FRounded&sort=popularity&selection.family=Istok+Web:wght@400;700&display=swap");
+/* Load the font from Google Fonts. */
+@import url("https://fonts.googleapis.com/css2?family=Istok+Web:wght@400;700&display=swap");
+
 
 /* Basic page setup */
 * {
@@ -6,6 +8,8 @@
 	margin: 0;
 	padding: 0;
 }
+
+h1, h2, h3 { font-weight: 700; }
 
 body {
 	font-family: "Istok Web", Arial, sans-serif;
@@ -110,23 +114,21 @@ header p {
 .card p {
 	position: relative;
 	z-index: 1;
+	text-align: center;
 }
 
 .card h2 {
 	font-size: 1.5rem;
 	margin-bottom: 4px;
-	text-align: center;
 }
 
 .card h3 {
 	font-size: 1rem;
 	margin-bottom: 10px;
-	text-align: center;
 }
 
 .card p {
 	font-size: 0.85rem;
-	text-align: center;
 	opacity: 0;
 	transform: translateY(8px);
 	transition: opacity 0.2s ease, transform 0.2s ease;
@@ -161,6 +163,53 @@ header p {
 	order: 3;
 }
 
+.py-5 {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: #ffffff;
+}
+
+/* Center the subscription form heading */
+.subscribe-title {
+	text-align: center;
+}
+
+/* Add extra padding to the subscription section */
+.subscribe-section {
+  margin: 80px auto;
+  padding: 0 32px;
+  max-width: 980px;
+}
+
+/* Footer styles */
+.site-footer {
+	background-color: #0b3b67;
+	color: #ffffff;
+	padding: 24px 16px;
+}
+
+.footer-links {
+	text-align: center;
+	margin-bottom: 10px;
+}
+
+.footer-links a {
+	color: #ffffff;
+	text-decoration: none;
+	margin: 0 10px;
+}
+
+.footer-links a:hover {
+	text-decoration: underline;
+}
+
+.footer-copy {
+	text-align: center;
+	font-size: 0.9rem;
+}
+
+
+
 /* Small screen tweaks */
 @media (max-width: 600px) {
 	header h1 {
@@ -171,7 +220,7 @@ header p {
   header p {
     font-size: 0.9rem;
     line-height: 1.4;
-    padding: 5% 10% 2%;
+    padding: 2% 10% 2%;
   }
 
   .timeline-title {
